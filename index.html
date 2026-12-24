@@ -472,8 +472,8 @@
         </label>
         <label class="filter-wide">並び替え
           <select id="sort">
-            <option value="views_desc" selected>高再生順</option>
-            <option value="date_desc">公開日が新しい順</option>
+            <option value="views_desc">高再生順</option>
+            <option value="date_desc" selected>公開日が新しい順</option>
             <option value="likes_desc">高評価が多い順</option>
             <option value="comments_desc">コメントが多い順</option>
             <option value="velocity_desc">1日あたりの平均再生数順</option>
@@ -949,7 +949,7 @@
         document.getElementById(id).value = "";
       });
       document.getElementById("includeOwned").checked = false;
-      document.getElementById("sort").value = "views_desc";
+      document.getElementById("sort").value = "date_desc";
       document.getElementById("fieldThumbnail").checked = true;
       document.getElementById("fieldTitle").checked = true;
       document.getElementById("fieldTags").checked = true;
